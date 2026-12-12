@@ -2,5 +2,5 @@
 sdkman_temp_dir: "/tmp/{{ playbook_dir | basename }}/ansible.roles/sdkman"
 sdkman_packages:
   java: "25.0.2-tem"
-  maven: "3.9.14"
+  maven: "3.10.3"
   gradle: "8.11"
