@@ -1,4 +1,6 @@
 ---
 dependencies:
+  - role: bash
   - role: shell-env
+  - role: unzip
   - role: zip
