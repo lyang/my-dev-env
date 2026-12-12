@@ -1,0 +1,6 @@
+---
+- name: "Install bash"
+  community.general.homebrew:
+    state: latest
+    name: bash
+  when: ansible_facts['os_family']|lower == "darwin"

@@ -14,7 +14,9 @@
 
 - name: "Install SDKMAN" # noqa: no-handler
   ansible.builtin.command:
-    cmd: "{{ sdkman_installer.dest }}"
+    argv:
+      - bash # resolved via PATH so macOS uses Homebrew bash, not /bin/bash 3.2
+      - "{{ sdkman_installer.dest }}"
   changed_when: true
   when: sdkman_installer.changed
 
